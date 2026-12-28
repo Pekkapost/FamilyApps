@@ -1,10 +1,10 @@
 {
-  "version": "0.10.1",
-  "notes": "Choose the screen for the cat and side panel",
+  "version": "0.11.0",
+  "notes": "Workdays and things to take to work",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.10.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlJQbkdNOGFqNnZSazlPTWNNRVJUMzdXcDFDQTFQTzF4clpBV0sreGlnSnhRQUQ1NGtJamxvZHowOG1wOHZId2RpMW5GdUVUYkUyL3BreElMaHczMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzNzQ4CWZpbGU6UGxhbm5lcl8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpzaTd5ejBtNXAwWHJpQnZDVTV3UUZEQnZrYW4vNlJBeGw2U3FGb0dOQ0kwV0dNQjB3d0lVa005UllBN0N5MElVRTFzODZ3LzFvYmFJRzZjcjJvZ0tEZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.11.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmFta2Z4WTFNbW5hcG5qNTFsWXJKWkRMdVdSWUYrUHJTWUFkckF0eVk4N1ppSE5qUERlOExna1g0czNBbkl4aXN6eXRMOW02TWoyZzdKRXNIYU8rS1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg1NTUyCWZpbGU6UGxhbm5lcl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMAphMEs2NlNya2tXcWxRaFRFUFZUNlE3bTJvWUUvMTZGOE9tbEhQVXJtVGppUjMyZUxERVZjNmplTWxiV3NnWExUeFlpUzV6cWVUZ3FVUExDeXVCWTRBQT09Cg=="
     }
   }
 }
