@@ -1,10 +1,10 @@
 {
-  "version": "0.12.0",
-  "notes": "A smaller focus timer that opens the big watch",
+  "version": "0.12.1",
+  "notes": "No more pictures on chores",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.12.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlRGVzVYZkxrYXdUV1J5WE4ySWQ1azdyZ09vTU5sMWZTMUxRSFEvMndMLzk3YllRd1RaZ2YzNG9RcXg5aUgxT0tLamN0OEdUYmlHOW5qdm9BQkxsR2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2MzU2CWZpbGU6UGxhbm5lcl8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApjb25DYlFqbnd2V2JnRWZWamE1bm5xL3JJTlNCdXlnWFcraEY2Q2pwOHo2VVY5Q05yV1hYQVhWWndlNGUzUGZHSFg4Qmo4c0ZIRGRWbS9ZaFpZWjhEUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.12.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlF2RGo1SXJSdkhDQzh0N1BnOC9HRlc5c3VPL081cSttRTlnejhzazJHbFZWa0p2bDJhTGh1emc1Q0xwYUx3ZnBmeU03c3pwSG9rNkMydFkwZTBEbHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg3OTE3CWZpbGU6UGxhbm5lcl8wLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMQpvNVZ1a1l3emxTQVJUZ1dEc2JiZzFJcmpBeG9yRmNscGU2Sk1MQnJ2ZytyL3crQ0JlZDhRRSsrUi9ML1dsOWl5c0gxQ0Y0OTZTVzlJQWEvQUNWR0ZCUT09Cg=="
     }
   }
 }
