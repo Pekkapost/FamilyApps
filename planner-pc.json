@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
-  "notes": "Updates itself",
+  "version": "0.10.1",
+  "notes": "Choose the screen for the cat and side panel",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.10.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlVSVDNLTURhVkNqL0E2RnRqNHAxL0ovTWFqNUEyV3ZxWTBzUitTcWRjRWhob1RYYmMxUEZSWkltSU5NT1VjWERkdTQxME1MSDVPNHh6cHcxbWorbnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQyNDEzCWZpbGU6UGxhbm5lcl8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMApiQTVQODdnTHQ5SWt6R3BvMFQrMWtydFgzZkdnYnljZ2RSa29iWHF4K1oveWpBSVNxZGxqck8rU3FuMS9VZTRtQ3Y3OEo0SlFaaGZ2Smg5U2QzS0dEUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.10.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlJQbkdNOGFqNnZSazlPTWNNRVJUMzdXcDFDQTFQTzF4clpBV0sreGlnSnhRQUQ1NGtJamxvZHowOG1wOHZId2RpMW5GdUVUYkUyL3BreElMaHczMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzNzQ4CWZpbGU6UGxhbm5lcl8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpzaTd5ejBtNXAwWHJpQnZDVTV3UUZEQnZrYW4vNlJBeGw2U3FGb0dOQ0kwV0dNQjB3d0lVa005UllBN0N5MElVRTFzODZ3LzFvYmFJRzZjcjJvZ0tEZz09Cg=="
     }
   }
 }
