@@ -1,10 +1,10 @@
 {
-  "version": "0.11.0",
-  "notes": "Workdays and things to take to work",
+  "version": "0.12.0",
+  "notes": "A smaller focus timer that opens the big watch",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.11.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmFta2Z4WTFNbW5hcG5qNTFsWXJKWkRMdVdSWUYrUHJTWUFkckF0eVk4N1ppSE5qUERlOExna1g0czNBbkl4aXN6eXRMOW02TWoyZzdKRXNIYU8rS1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg1NTUyCWZpbGU6UGxhbm5lcl8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMAphMEs2NlNya2tXcWxRaFRFUFZUNlE3bTJvWUUvMTZGOE9tbEhQVXJtVGppUjMyZUxERVZjNmplTWxiV3NnWExUeFlpUzV6cWVUZ3FVUExDeXVCWTRBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.12.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlRGVzVYZkxrYXdUV1J5WE4ySWQ1azdyZ09vTU5sMWZTMUxRSFEvMndMLzk3YllRd1RaZ2YzNG9RcXg5aUgxT0tLamN0OEdUYmlHOW5qdm9BQkxsR2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2MzU2CWZpbGU6UGxhbm5lcl8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApjb25DYlFqbnd2V2JnRWZWamE1bm5xL3JJTlNCdXlnWFcraEY2Q2pwOHo2VVY5Q05yV1hYQVhWWndlNGUzUGZHSFg4Qmo4c0ZIRGRWbS9ZaFpZWjhEUT09Cg=="
     }
   }
 }
