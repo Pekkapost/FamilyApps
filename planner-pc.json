@@ -1,10 +1,10 @@
 {
-  "version": "0.13.1",
-  "notes": "Updates install when you quit",
+  "version": "0.14.0",
+  "notes": "Weeks start on Sunday, swipes move submenus first",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.13.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmRCTDd0MC8zZTFyT2M1ZXBnU3VsdS8zZHVwRmNKak9rMDRrQWVMUnF0cDZMaytqbExCVDJyWjJvZW5MTEFYMEw2WDlFVExHTjBteUhwalFIU2d5RlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5NTM1CWZpbGU6UGxhbm5lcl8wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQo0QVB3WU55enJXcnhwaU05Tm84R0FNUDJPcWRQVkF2L29TL1RRU05yN2JqTFdzL1BrblZrdzhseUxCY21vZFhROFJKbEdyWERjRmdpd0Q1YVZhcDJCZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.14.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmVBUkFIeEJkT2JlZnRLYWtXOVluSTIwU09yQ0dlYmZCNExQWEg4TkJLSnJPQm0rejVZTFVCY2J1bmIwS05IL2tRc0hLVzJ4NEZKYUdQSEVTeHNCTmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUyMjEyCWZpbGU6UGxhbm5lcl8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMApMbFk0OXZJaTJmemkxY0ptd3YvUmh1WkFuVXhibWRHcXVieDREeFh6a202YTllcXduNHFwSHpucjdWY0xRclVEMVJxa2ZDZGVvTnFTa1p4bkQ1WWFEZz09Cg=="
     }
   }
 }
