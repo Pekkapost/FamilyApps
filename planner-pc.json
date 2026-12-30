@@ -1,10 +1,10 @@
 {
-  "version": "0.60.0",
-  "notes": "Matches phone 0.60",
+  "version": "0.60.1",
+  "notes": "Weekly scores in the half window, tidier Plans",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.60.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdllRejc2ZHZBSXNNVkdnNFI4Rnh1eDdCV01MTTk3Yldxb29wYkxwYktld2RtcS9IckI1OUZmNE1hd3l0c3QxM0dHbmloTTV5ck02Z25WWGFIQzAxMXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMTM4CWZpbGU6UGxhbm5lcl8wLjYwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjAuMApFQjdsQkRtaFVJQ1pxbnk2WmU0OXpqVUxJaHBFM0tqWm9PeVB0ODR3SGJOcGxLSGl4N2U5Uzh1QitKQ25vV2pZOEVOVHFOaGxOSFRkclVFZk5SSDJDUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.60.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlJXbnFpUG9SWnVPblE1ZVE1Z1dzclU3aHZYWEY0bVNHemNSZjdyeS9leXdwU2xGQkVhejFqbi96c3VhdkVpVUUrTEJLOHhjc3RlU0VEVXRYNkxUYnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcxMzI2CWZpbGU6UGxhbm5lcl8wLjYwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjAuMQpRbGh6OGR5ZUd3NEEzNzhXRXFkZGsyYTlYWGhFZjZWQys3bnJJUFN4TEJYUW1BU01NN1B1UmtUSDhTdVdaTHBpcXhzZHpFK0d5THBORG96UlZRc2pDUT09Cg=="
     }
   }
 }
