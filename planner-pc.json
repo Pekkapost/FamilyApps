@@ -1,10 +1,10 @@
 {
-  "version": "0.55.0",
-  "notes": "Phone 0.55, a cat that tells what comes next, a side panel that can stay open",
+  "version": "0.55.1",
+  "notes": "Settings are saved more safely, Today stays quick, hours on the Today card",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.55.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlliclBpdVNkS3QzTDFwMVFISmxuWWpjaUtrR0QwQmtSc2diaXZjRENUcmgvek1xRFZQMEhYVWt5MHYxMzY1NTlidWRtSlJiWTNJRVo0MHZhM2lXWmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1Mjc2CWZpbGU6UGxhbm5lcl8wLjU1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTUuMApLV0JyVDZSOW9ZblJRVVh4ckU2TVZzVU1JYUdQUWpUWGwvS1JDdUFNNkZaejNkWUY4NUFCNU15b2I3UGNLM0VqTUUza3c2QVdyeVVXUmpUQm1FQ3JEQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.55.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmMwbTVSVTljM0dmT05waGoxWE9XWjFpaEcyVGJCa2IzY0traU9FQ0VMZHp3YXdjZWNTRUNiS2Q2R1p6TU9LLzZra0dkdy8vbThoV2FjWEdneDdMM0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1OTExCWZpbGU6UGxhbm5lcl8wLjU1LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTUuMQpHZCtEQ3NxaTNldTNuOXpFckN1cG1pdWw0Z041RXF3cnNEUVdnM2wzL0htT0loenhmM3hqOE5QbG1ZZEhBbkdQMFVBM0p4N1hVL2NsRTBMVVU1SnBBUT09Cg=="
     }
   }
 }
