@@ -1,10 +1,10 @@
 {
-  "version": "0.56.0",
-  "notes": "Matches phone 0.56, with a Coming Up card for the desktop",
+  "version": "0.56.1",
+  "notes": "Drop or paste links to save them; the forecast keeps up while the window stays open",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.56.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlZhNllNMXdnYmRpZU9LNVRqOXhNZnEzR2I2M2hKKzRHL1doM244VjhqT280R1lmc1l2YUZFVmRya2ZnRTdEZlk1Z3NVQ1JJRXhRWWFEQXlLdmU2TGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI3NDU5CWZpbGU6UGxhbm5lcl8wLjU2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMAp6bzY4QncwNDFNUGZyaFF4TzRoZGpnZTY3MHdtRVZ1NUJ5T3dkV0g2d3l3cWFRY0QxN1dRQVJjU1Q4U3JqeVVrcWd5MUQybU9oQ1NOVXZ2NkZxdkNBdz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.56.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdllXcUl2c2ViUEtpWE1vbGtMdW02K2ZVR3M5cnhNZVVHMW9BMTRjV0NmVDNRK2NwUXhVMG5oeGdJNTFub25xQys1UUFYMVRLSzVEYm9ia002MDZCOFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI3OTUzCWZpbGU6UGxhbm5lcl8wLjU2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTYuMQpsVmlQcGwzc1QzalNid0Z5T2F5QS8xS054bDVFaThObjRXQ0VDalFyRnlzQjhvK0ErYit2VGZ4TkYzTE81ZElDemRLYmQ0N0Z4Z1NaRzdwUmhGNWdCZz09Cg=="
     }
   }
 }
