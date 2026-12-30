@@ -1,10 +1,10 @@
 {
-  "version": "0.44.1",
-  "notes": "The weather picture stays clear of the link, and Today stays in place when you pick another day",
+  "version": "0.46.0",
+  "notes": "The new Today page: a row of days on top, and everything on one screen",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.44.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlVhWGhzSGdLbnA5c3M4d3VRN1B5Z3I1R0RaWnZQVGw5WnRNWVEwczBIZEhObjd4Ukd0OWVXR3B5SEF2VE1KYUNxY05lZ2FmTUgvQlQ3aHNTV1hZR3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkyNjU3CWZpbGU6UGxhbm5lcl8wLjQ0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDQuMQpHT2lFK09WRWJUL1VIbDREbXljV2RmOFoxb3VOUXRRVEUwQzcwUnM1djlmeVNGU3RwZkU4SXc4NjhVaCtkdDZRYTlqZUV1VXorcWJjQzluRlJEbVFDZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.46.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmE3a1lYeTVIb3lCQ3B0ZnVNL3dFbnh1aEl4YjRLckNnK2pVUXl6VmtwdThvTDZYQXVXeEpnK0E0Um9lckh6RHZZTUk5OGF5ek5Ic0w0SHN6Q3A1MlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0MDQ5CWZpbGU6UGxhbm5lcl8wLjQ2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDYuMAorYmdmY0ExVUdTWFlxYU5QQ096OEorVXRUMmFORk9yRFZoSFJnMjFCbTdpUCtjWDlEWGZuTVR5eTZUanVtRUlGY3pqNElGVkhlek9xSHM1S0xhVzRCdz09Cg=="
     }
   }
 }
