@@ -1,10 +1,10 @@
 {
-  "version": "0.53.1",
-  "notes": "The cat stays where it is when the side panel closes",
+  "version": "0.53.2",
+  "notes": "Find with Ctrl+K, keyboard shortcuts, Windows notifications, a napping cat while a timer runs, and the window opens where you left it",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.53.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlRtaVM4N1g1aXE3cU4rTFBBeEtnNHlKdVZxU3NRVnVJL0ZlMklkTW5GSS83VFl3NjZscGpMeUdqeHJZSjVzRXd2ZDJFR3FndzYyZE82THVVdnhzN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE4NTUxCWZpbGU6UGxhbm5lcl8wLjUzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMQpVT0NycktmcWw0aFNHVnRwOXpkSjVkZXExTWcrMTdwSEw1dUkzaWFqRnU5OFRoSlRHSzdPNGpNMWpUQmhVdmJQUHEyMVcxWkNHekovQTd4bkV1eWhEUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.53.2-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhUbjBGaW1IaTdURFRJOWFVZ1BYSXkreERGdll1TklHS3V0em1DaGVvYmpsYnFSdWRoQ2NTZ01kb3VLWWprUUw3cWM3bFlDZmc4V2VvTkg1a01UVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIyNTQyCWZpbGU6UGxhbm5lcl8wLjUzLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMgp4VWdKMG5nZzVSaUZzNVY0Rm5FKzdPVHVmWnRCb2R4aXBtTEd4MThaclkyKy8yY2tlUW9IY3V6c2d2L0ZkVjNXRTVwR0ZYVi93U0toVGcwZU51U0dBQT09Cg=="
     }
   }
 }
