@@ -1,10 +1,10 @@
 {
-  "version": "0.44.0",
-  "notes": "New page tops and cats, clearer sign-in",
+  "version": "0.44.1",
+  "notes": "The weather picture stays clear of the link, and Today stays in place when you pick another day",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.44.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlQwa0FBcnlDckI2bVBDUXp4WDNzUFhuR0R2WDRSS0ZRMnBRc0ZWRFA1VVJVT2F4RndmaWdUamhkZlloYjZVU0dmTmZ1d2kxbWU5SEwvZGVMMmRFR3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkwMDM0CWZpbGU6UGxhbm5lcl8wLjQ0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDQuMApVVXkxd2V0OU9KcUt6b3FkRGF5US84ZTJ0YXVsVW9tWTFTQjh4emVTeFQ5OGp1MHp4RlR1UGVXNWhmRDJpempDS1p3ZXFZblFZTlRLTk1pMGNQcnpEUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.44.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlVhWGhzSGdLbnA5c3M4d3VRN1B5Z3I1R0RaWnZQVGw5WnRNWVEwczBIZEhObjd4Ukd0OWVXR3B5SEF2VE1KYUNxY05lZ2FmTUgvQlQ3aHNTV1hZR3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkyNjU3CWZpbGU6UGxhbm5lcl8wLjQ0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDQuMQpHT2lFK09WRWJUL1VIbDREbXljV2RmOFoxb3VOUXRRVEUwQzcwUnM1djlmeVNGU3RwZkU4SXc4NjhVaCtkdDZRYTlqZUV1VXorcWJjQzluRlJEbVFDZz09Cg=="
     }
   }
 }
