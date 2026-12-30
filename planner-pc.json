@@ -1,10 +1,10 @@
 {
-  "version": "0.47.0",
-  "notes": "Drink is a fishbowl and Focus a napping cat; clearer small words in the side panel",
+  "version": "0.48.0",
+  "notes": "The cat no longer flickers, Settings keeps its layout, and Today matches the phone",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.47.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmIwdVlxSUdvUHl5MHR2cWZaVkt4bjFCYnc3NWtoNFA2TGhGSWFTckxwV0Q3TjN4OFJiTlo3aHpmWXFKUVFsbHUzZDExQ2lhUDJ0dmhGZkhmME96ZEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NDQwCWZpbGU6UGxhbm5lcl8wLjQ3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDcuMApMRmpveTltRUpZTGpYY2tGdmVKRDJBQzdvQ04wYWt3cnk2SWlVZnpHNmt6V3QzbU9STEJNb0FIS3VmcEw2WWE4UTNMNVVLZVlrODdmelpOeW9nRGxEZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.48.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhsZHhNbllLRDVPVEtKbE5ZeGlPbG9sOUNzVkxPMzlkR1psZGRSVzdDWjY3d292STE0dFV2SDNtd0NZVlV4OXoxSzlLdllGbC9aQzAxbFVWeFR6QUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk3MTk5CWZpbGU6UGxhbm5lcl8wLjQ4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDguMApSb1NwQk9XZlF3U1dKT0lhdTJBdHEvVHA4a0picUl6NEg0WlAvYjVjYmhCOXRZV3JIMmsrQnlQUkdmUXhrMU85ejdVVFF6K3NjNzJ0c1hodmxiWE1CUT09Cg=="
     }
   }
 }
