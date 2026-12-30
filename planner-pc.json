@@ -1,10 +1,10 @@
 {
-  "version": "0.54.1",
-  "notes": "The day by the hour, event reminders, the real sky",
+  "version": "0.55.0",
+  "notes": "Phone 0.55, a cat that tells what comes next, a side panel that can stay open",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.54.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlNQYW1vUGdyVzlBTFpXYmZFaDJKN0FicTNEU1ZGL0xPdkkvZlczeDBnQUtmY3o4d3VSSnIzalYxOVZjRmpndGRQeUk1UnFXL2dsRGEzaWZYdDlGaGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI0NDYxCWZpbGU6UGxhbm5lcl8wLjU0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMQp3cUZJeGtPMEhVcTJWS2x4bkUwOXdUbUlJaUZ0cVNMWEN0NXRwOHZHbUNXZERMMHl5dHl1bHRhMjRvbkhnWTVzYlAveXhOZzFHYTR4aGtocythUDhCQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.55.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlliclBpdVNkS3QzTDFwMVFISmxuWWpjaUtrR0QwQmtSc2diaXZjRENUcmgvek1xRFZQMEhYVWt5MHYxMzY1NTlidWRtSlJiWTNJRVo0MHZhM2lXWmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1Mjc2CWZpbGU6UGxhbm5lcl8wLjU1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTUuMApLV0JyVDZSOW9ZblJRVVh4ckU2TVZzVU1JYUdQUWpUWGwvS1JDdUFNNkZaejNkWUY4NUFCNU15b2I3UGNLM0VqTUUza3c2QVdyeVVXUmpUQm1FQ3JEQT09Cg=="
     }
   }
 }
