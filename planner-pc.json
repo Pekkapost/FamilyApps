@@ -1,10 +1,10 @@
 {
-  "version": "0.58.1",
-  "notes": "Stats shows the life score week by week; every shelf in the garden can be reached",
+  "version": "0.59.0",
+  "notes": "Matches phone 0.59",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.58.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmZhMi91M0tUVVZCMTlyajI2MWhnSXl5cjkwU3ltT3EyOHNJQkRFbnZzNldNRXREZXNKSnc0aEhXaGo3MVRYN1h5eDdYbzRVYkJXWmh6T1pFZW5sZlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYxMjQzCWZpbGU6UGxhbm5lcl8wLjU4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTguMQp6MFBneFltVnpFNUVsaUwxek9XQk9zbW1vZUJMdFBRVVBNY0FkZE0vRUc1QnRXUmNDd1BiZHN2UDVIZXhlRnJHcVpRSjgwek0xTmhzaWp3Rko5b3RBUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.59.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlNrOHdIcEs5SEJndHBtS2RtRHBhOTc5UzhmeUdQT1ByS2hyMDc1YjZoUkhCYXU5dzdnL0hnbVpzRUtKbUdGV05pRitOWHJjMEJqWlhYZHJiWHVEcVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1MDM3CWZpbGU6UGxhbm5lcl8wLjU5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTkuMApJR0pZYk00d2lsdFFxM25OcVFjUkNTWkswVzYwRTR4YmV6U1hXendFcjJ1a1JYb3NiOStqeEhGeW4vQUlUeFZaNDhJdS9sWUJZVzl3NWdyQTc5SE9Edz09Cg=="
     }
   }
 }
