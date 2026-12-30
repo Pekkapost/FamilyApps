@@ -1,10 +1,10 @@
 {
-  "version": "0.53.3",
-  "notes": "Desktop cards for Chores, Today, Drink and Focus",
+  "version": "0.54.0",
+  "notes": "Matches phone 0.54: rain in Today, skipping a chore once, new Dates and Garden boxes",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.53.3-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmVIL0NBd0tTS2pjVXc2bE9ZZFJIaHpzVFhUL2NZUXNIa2paZjgrempwODR4cmR2cnhINFp5RjhzWE9PWWx5WjJkVlVDV0VFOGVXNjBaYkM4VCtWcncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIzMDk5CWZpbGU6UGxhbm5lcl8wLjUzLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMwpwVXRadnFuTnFMQjNWNEdxeUR3U0RsR3cxUXo1VXBnTkF1NGd1NCtoTnJydjVLSFlWMy9xUWFiTkR6dkg5Nk1iMDZDb1ZtWSttUHlYOTlqSTVjNTdBUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.54.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlIyL0xwQzVmZmZSSWxSN24vZDdrTnZ5b3VNSUpYdXZNa0VxeDZ5aEY2VnptSytwQ0dzYmdwd0xKbHg3eVc3aVBHMUpHRVVrUDZqaXZjY1hlYVdOUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIzNzczCWZpbGU6UGxhbm5lcl8wLjU0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMAorY09IcUdzVU4xMERNd2RPMDA5Z1lBVW53ejlqVkpSaitKSWF0My9XVlNtcU5ESC9jZ1MrbVhvVlpxUVJ6UlpIZWwrQWhHVUF3M25RR1h5NUJJM1NBdz09Cg=="
     }
   }
 }
