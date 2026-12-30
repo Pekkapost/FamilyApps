@@ -1,10 +1,10 @@
 {
-  "version": "0.49.0",
-  "notes": "Chores start with capitals, and Settings buttons stay in their boxes",
+  "version": "0.50.0",
+  "notes": "Stats in one layout, like on the phone",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.49.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhxMGNoYk5qU1hFNjhhZnVVY1pVelIwaXkzUEJUakZxVEpJQ3B3Nk5UeENuaW95dm51MDlaSHZBZUY3ZzI5MmdwUG1wOW16YmpId1h3WDg2WnZubmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk4MTMxCWZpbGU6UGxhbm5lcl8wLjQ5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDkuMApMZENIcjhiRnk1Um5TNGhPdnNWU1UwTS80NE9Bb2VkL0lsMUdCa1M3NGJCM0xpaStDWkFMQXcxSnhPQnFqUjZ2UWRJRnQ3Y2R2ME9hMWdsSCtFUnZCZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.50.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhzS2dpc3VIL1liNDBoVkJGckYwSkdNVC9jc2FlRTAyUkt1d0dUckp2KzBtVmVEaFd4N25kZmNkOWhjbmYwTGRxeWNGL1lFa0xPbzhqV0tJSGNndVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk4Njc0CWZpbGU6UGxhbm5lcl8wLjUwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTAuMApUY3J0SERvbVFJRDVvZCtySlNRMVVyMHhPZEVlNml4WEoycitTQ3dvSDAwcWFYNTh3RHhzbjM0Y0x3ejJaajNRclRnaExJcXNhSEh1YWI0NndRTGxDQT09Cg=="
     }
   }
 }
