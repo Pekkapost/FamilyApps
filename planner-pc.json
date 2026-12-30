@@ -1,10 +1,10 @@
 {
-  "version": "0.57.0",
-  "notes": "Matches phone 0.57; the icon by the clock opens Focus Timer, Shopping List and Dates",
+  "version": "0.57.1",
+  "notes": "Dates shows the next 7 days hour by hour in a full window",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.57.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlJ4YW5mYk1iekgxckVyMW84WEg5WUhpOWtLSVhHQ1NnMDVMekVBYXlZRGdEK3VnWGc2L2tpdG5xdktyUEt3RXgzY1N6dnZ0eXdWZXJDNWJVRnNxZ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU1NjU1CWZpbGU6UGxhbm5lcl8wLjU3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTcuMAppaGlXYnFPUk82MnBLN253R2w3YU5RWmRVdUlvTDFtWnk2emV1b0h3cE5pRFkzakJMOW40YjltVVN3dXdzSCtPS0h4OEZRcm9jT3Mvd1JEVzNnZ1FBdz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.57.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlh2bU5SL3A5Q3NYM0xFWDhNbTVhRXpLZ0wzNHlReTFHMTRwTzZxeDF0KzZVdzB0UldIcExnb2RRNzF4M1JaSTNndmw1Q1E5NkdHSXRxa2NYdlNGNmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU5MTM4CWZpbGU6UGxhbm5lcl8wLjU3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTcuMQpjNzRseU4yWHZKMXpmdDYyZmRyRnBRZFRrU1czQlVGcUdUYWd1UCtTa2JVK0txTzdFM0NQRmFDWnp6Tmg0WE9ZcHB5Y2JqYzBGUFJvdkx4b3JIRjBDZz09Cg=="
     }
   }
 }
