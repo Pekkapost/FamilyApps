@@ -1,10 +1,10 @@
 {
-  "version": "0.54.0",
-  "notes": "Matches phone 0.54: rain in Today, skipping a chore once, new Dates and Garden boxes",
+  "version": "0.54.1",
+  "notes": "The day by the hour, event reminders, the real sky",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.54.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlIyL0xwQzVmZmZSSWxSN24vZDdrTnZ5b3VNSUpYdXZNa0VxeDZ5aEY2VnptSytwQ0dzYmdwd0xKbHg3eVc3aVBHMUpHRVVrUDZqaXZjY1hlYVdOUWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIzNzczCWZpbGU6UGxhbm5lcl8wLjU0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMAorY09IcUdzVU4xMERNd2RPMDA5Z1lBVW53ejlqVkpSaitKSWF0My9XVlNtcU5ESC9jZ1MrbVhvVlpxUVJ6UlpIZWwrQWhHVUF3M25RR1h5NUJJM1NBdz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.54.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlNQYW1vUGdyVzlBTFpXYmZFaDJKN0FicTNEU1ZGL0xPdkkvZlczeDBnQUtmY3o4d3VSSnIzalYxOVZjRmpndGRQeUk1UnFXL2dsRGEzaWZYdDlGaGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI0NDYxCWZpbGU6UGxhbm5lcl8wLjU0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTQuMQp3cUZJeGtPMEhVcTJWS2x4bkUwOXdUbUlJaUZ0cVNMWEN0NXRwOHZHbUNXZERMMHl5dHl1bHRhMjRvbkhnWTVzYlAveXhOZzFHYTR4aGtocythUDhCQT09Cg=="
     }
   }
 }
