@@ -1,10 +1,10 @@
 {
-  "version": "0.50.1",
-  "notes": "Updates also go in while Planner is minimized",
+  "version": "0.52.0",
+  "notes": "New Stats and Plans pages, and a calendar to pick a week",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.50.1-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmUwVnE1OVh6ZGNLSVpwdElQKzFHbVVVQUxVSmtXSlVaRXpEWmZwcGVHS0dWcGhINlgxcllWSE9KL1kzZHhPR1dJNDVGVmVmaThpTVU2RlRicWVNOWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAxNzc1CWZpbGU6UGxhbm5lcl8wLjUwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTAuMQpqYlZFbzdyVk1oSUxFbVE2YklicUJQVDFuRndBTENtZVRyc2JOY3IxMEZuOFZIcHZNZGtJZVh6NEdpNUdHN2cyVWhOdnZPbWdDcHc1d0VaYkZ2aGVBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.52.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlNObS90ZU4raVZ6eDJLcHB1ajlnMGI4ME1jSVZIRGw5eTVRMERKMWlybnEwOVpETU4xdFlzU0RaSm9rUW1qT2Jwdk1EVVQzQlRqajJONklVMG9JRGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2NDQyCWZpbGU6UGxhbm5lcl8wLjUyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTIuMAp1bzg3YzZsVXFFSDgwZUhkMUdodnJpQ3M2R1hGSXc4YWpLOFlxVkNKWmZhWERPbUZLak9GZXpNRlUxME1DUlM1MWtjdk1remhDaXk1TU1rZEtzc2FBdz09Cg=="
     }
   }
 }
