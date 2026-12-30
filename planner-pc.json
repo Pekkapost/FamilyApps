@@ -1,10 +1,10 @@
 {
-  "version": "0.53.2",
-  "notes": "Find with Ctrl+K, keyboard shortcuts, Windows notifications, a napping cat while a timer runs, and the window opens where you left it",
+  "version": "0.53.3",
+  "notes": "Desktop cards for Chores, Today, Drink and Focus",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.53.2-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhUbjBGaW1IaTdURFRJOWFVZ1BYSXkreERGdll1TklHS3V0em1DaGVvYmpsYnFSdWRoQ2NTZ01kb3VLWWprUUw3cWM3bFlDZmc4V2VvTkg1a01UVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIyNTQyCWZpbGU6UGxhbm5lcl8wLjUzLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMgp4VWdKMG5nZzVSaUZzNVY0Rm5FKzdPVHVmWnRCb2R4aXBtTEd4MThaclkyKy8yY2tlUW9IY3V6c2d2L0ZkVjNXRTVwR0ZYVi93U0toVGcwZU51U0dBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.53.3-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmVIL0NBd0tTS2pjVXc2bE9ZZFJIaHpzVFhUL2NZUXNIa2paZjgrempwODR4cmR2cnhINFp5RjhzWE9PWWx5WjJkVlVDV0VFOGVXNjBaYkM4VCtWcncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIzMDk5CWZpbGU6UGxhbm5lcl8wLjUzLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTMuMwpwVXRadnFuTnFMQjNWNEdxeUR3U0RsR3cxUXo1VXBnTkF1NGd1NCtoTnJydjVLSFlWMy9xUWFiTkR6dkg5Nk1iMDZDb1ZtWSttUHlYOTlqSTVjNTdBUT09Cg=="
     }
   }
 }
