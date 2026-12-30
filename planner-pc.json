@@ -1,10 +1,10 @@
 {
-  "version": "0.50.0",
-  "notes": "Stats in one layout, like on the phone",
+  "version": "0.50.1",
+  "notes": "Updates also go in while Planner is minimized",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.50.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlhzS2dpc3VIL1liNDBoVkJGckYwSkdNVC9jc2FlRTAyUkt1d0dUckp2KzBtVmVEaFd4N25kZmNkOWhjbmYwTGRxeWNGL1lFa0xPbzhqV0tJSGNndVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk4Njc0CWZpbGU6UGxhbm5lcl8wLjUwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTAuMApUY3J0SERvbVFJRDVvZCtySlNRMVVyMHhPZEVlNml4WEoycitTQ3dvSDAwcWFYNTh3RHhzbjM0Y0x3ejJaajNRclRnaExJcXNhSEh1YWI0NndRTGxDQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.50.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmUwVnE1OVh6ZGNLSVpwdElQKzFHbVVVQUxVSmtXSlVaRXpEWmZwcGVHS0dWcGhINlgxcllWSE9KL1kzZHhPR1dJNDVGVmVmaThpTVU2RlRicWVNOWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAxNzc1CWZpbGU6UGxhbm5lcl8wLjUwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTAuMQpqYlZFbzdyVk1oSUxFbVE2YklicUJQVDFuRndBTENtZVRyc2JOY3IxMEZuOFZIcHZNZGtJZVh6NEdpNUdHN2cyVWhOdnZPbWdDcHc1d0VaYkZ2aGVBQT09Cg=="
     }
   }
 }
