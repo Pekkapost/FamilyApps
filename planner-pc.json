@@ -1,10 +1,10 @@
 {
-  "version": "0.73.0",
-  "notes": "New button colors",
+  "version": "0.74.0",
+  "notes": "Same colors, better fit",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.73.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlU3R0RVaHVnUStjVHBJOFFFTzJXVHVDb2N3MEtZamtWR2FjS3huTDJQb2MrbjRzTFVqODZwUWNEOGJoRkdYT1ladldOSXRwRkdId2E4ZXV3dDRaa0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ0MDUwCWZpbGU6UGxhbm5lcl8wLjczLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzMuMApZZWVMWnN2OVh0V1hKSmphZzFaTHR2SldrNHpOTmg0RUJHREg2UkF2dC85cnRVcjBIMmRzYkpudC80Q1p1U3BSbHdkdm5kT0JuN3kyRmV2L1VkNlhBZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.74.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlF2ZmZNcHZBUGNOVVR5ZlcyaFBUUFZ3NmpQR0Vya09obGJpZTE4RnViY09vL0FmVVBBcWhkbUJ5UkF2eHJxVXdLR0s3eEVIQU5OVEhTUjVCek1OU1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ3OTUxCWZpbGU6UGxhbm5lcl8wLjc0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzQuMAo4YU9Xdk5tOVFkRktnc3huakl3bnluT2FtbzNUNUR0YXFneUVoT2E4dlowVmtKTFBZM0VjalFuc1VxSWczRnB0WUY3V1FsV3NjQmV5UGtNVHNZQUhCQT09Cg=="
     }
   }
 }
