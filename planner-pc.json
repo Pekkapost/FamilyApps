@@ -1,10 +1,10 @@
 {
-  "version": "0.67.3",
-  "notes": "Every page fills the window",
+  "version": "0.68.0",
+  "notes": "Security fixes, naps, Coming up window",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.67.3-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlRJMTVOOVhhQnFWYVQ1eWNQcTNjYmV4YWxaY29IMXk3VlB6WWhwQ0N0UE4xbUozdktjcWlWMUV6ZUYvOFJ5VVFFKzBKZlZ2Rm9oanV4bnhxejhZV3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3MTIwCWZpbGU6UGxhbm5lcl8wLjY3LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjcuMwp6UlJPYmZxZ2FEZG1JUHFvcUlIQnNFQkZpSmNZQ3NVamlUYVQwck9idWdQUXJkY2kwNzNDWGhjSVp0K1g5T0cxM0hJbHRGUlZGUkJVWTNCRThrMkhBUT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.68.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlpKL0dndDcxcWg1dTlPcFkreDZma2lCVVVvNmlYS2Fnd3FGMHM0dklRSERyd1hjblE3cmhSN0x6QkpHN2l6cWlrM1BwTisxZVl0c3FocFhvUEFnY1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzExNTU4CWZpbGU6UGxhbm5lcl8wLjY4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjguMAp4bUVabGFsVXl6SXNmbUlQT0VpbHZVTlNicmtXSk80YjNzalQvV1pDQWlvVXJZSVowSnB1cEtldUtQaG9QelNiSzAvZUhERUF3d1NjVURkVWtSMmJDQT09Cg=="
     }
   }
 }
