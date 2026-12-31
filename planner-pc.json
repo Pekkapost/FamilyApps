@@ -1,10 +1,10 @@
 {
-  "version": "0.65.0",
-  "notes": "Matches phone 0.65",
+  "version": "0.66.0",
+  "notes": "Matches phone 0.66",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.65.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlJZVktKTW9yaHMzT0lGU21oNTdIZ1FaOTd3cHNUU1NEOEYyTXJaclp1a0txREFWVkZ0SG9BclN5cVBZcFlVZ2hVUG41czhSN25SV0pLTTgzSE4vOEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk1NDMxCWZpbGU6UGxhbm5lcl8wLjY1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjUuMApISEVnVFk4S0FSS0ZkZGhWT053M0lSdlJJMFNYV1p2QmVGY3owVHAyU0pXd05UclpDS0JyZXk3WWZrY1d3ZUhJWTRLUDFKQmFYMExYTk9HR2t6Y1hEQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/family-apps/main/planner-pc-0.66.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlVLak9KVUxnZkRjNjIrYnF1UktnVmp6VDlNN0JnOUlCS0ZxOE5Ub0g5bGRvbFNSRDdlaTZ6U1QvNE1JTmU3Q0tLL1M2Sy9XOHpXSWVQanVVYmxYZUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk3Mzc1CWZpbGU6UGxhbm5lcl8wLjY2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjYuMAppZFBQc2c2L3FDcmVxSk5BQm9LUEd3bmFRdWFoUXllclFGRjZRWFp0eUprWHdxZW9JcUNxQzd2UXl1M2pIbHRxSks3dFc2YjJKc25ua3VjZFZERVlDUT09Cg=="
     }
   }
 }
