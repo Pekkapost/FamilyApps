@@ -1,10 +1,10 @@
 {
-  "version": "0.69.0",
-  "notes": "Now called Sakura Schedule",
+  "version": "0.70.0",
+  "notes": "Energy boxes on Stats, the new icon, and Stats fills a big window again.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.69.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlU1SWpxSHoybmRvZExrczlrTVNCWTYvTzJkZHRTTEtNb2ZPY0NTcmpmZmt5L0owRXdiRWRYOGkwd2NHM3ZCQmZab0RNQ1V0L0ZwU2s5ekhlUzVWbmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE0MjgxCWZpbGU6UGxhbm5lcl8wLjY5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjkuMAphby9jZnRMQnZTUWZIbkgyM1lNV0FzOU5lUGx0ZnlEL1FIY2JZa01uc1JzeGZraVJ1cmcrMm9nUkFjOXhoWXVZcU5KQlNnL0RuV3hoZWM3eENCMWZBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.70.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlZhRzdSV1Q4Wkh4SmV5S2RjOWpMRTRsSWJmZnZySFJMbVV5dUgzZHJUVXZXWmhYNEZQdmNicjB6LzM5aC95d3ZCYk9XL3NDQ2NzbHg1ZlB5L255dGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE3MzE3CWZpbGU6UGxhbm5lcl8wLjcwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzAuMApTalNwYVAwZzcxemhrOVpTWkU0MVMvdFdDajVGSFFVSnV2WWJMQ1Q4TUl3QVNEQjdzaXE3MGJCSlRPcmFXS204OGswNXpnMHc2T21wTTNxTFpWKzlCUT09Cg=="
     }
   }
 }
