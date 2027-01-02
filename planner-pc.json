@@ -1,10 +1,10 @@
 {
-  "version": "0.77.0",
-  "notes": "Pink sunrise and sunset, white birthday cards",
+  "version": "0.79.0",
+  "notes": "Pink title bands on Today, capitalized titles",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.77.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdmRNdzdjQXJaSWFhdVl2Nk11TjFBb3FGRWROWTRia2VLSEx4eGdUNWpxM0NlWFIrRkhmOXpRYVdiRFdISHlKQy91T05rMlE2SUkyNmpNamM5aUlNWWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYyNDA4CWZpbGU6UGxhbm5lcl8wLjc3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzcuMApvUHk4b2RON1NPT3F5LzZWUkRLN1pscDlvWUI5d1BOVGVTSXkybXNKWVhUQkplVXRHMEhCS01yaWMyWm9LaG8xaHIrWk1PSDROb3dNbVFqMThud25Bdz09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.79.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlZUeVVTQTVwWGhDUWlmNGtjbElvZXdJUFFOWkloNHo2VlVCM2pmak1RdU14ZGhKQ1lhTVRYSUxGVWptRHFxeUpwQ2c2Rlo2QTJyOGRFMHl4bjl4bHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODcwOTk4CWZpbGU6UGxhbm5lcl8wLjc5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzkuMApUOThTZ2JaSnVOeURJeWtuR1hyd1dBN250Y1hQazVsZEpDSWpYajhJSW1jWkZQTlN0Rnlkd2JXR1BsZ1hVL0EwTndNNmU4N1Npeit2bEFqU2tPam9EUT09Cg=="
     }
   }
 }
