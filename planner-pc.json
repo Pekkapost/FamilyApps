@@ -1,10 +1,10 @@
 {
-  "version": "0.75.0",
-  "notes": "Small tidying",
+  "version": "0.76.0",
+  "notes": "Softer colors, Add at the top of Today",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.75.0-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlIxMnNIL3lUTW4wTHRiSXZjaGQ0aDJOQi9DMUJYYWhtUlFTREFFWjFGVEVDQ00zWk8vYmdVcStzTm1MaGdqeG9oUkpDSW5QVGo0aDdxR3I2Y1JvU3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5NTA4CWZpbGU6UGxhbm5lcl8wLjc1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzUuMAozdzJtNGZuZUdUY1dsVkRhV0VHa0JCdXc1RTRCZTc2YlJmeVJTVmZZRytDSi9QN0JEZFJzb2lPbkJKWVg1d09tY2pDeEo3dzVIRWtMTVM0N1QwRFlBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/Pekkapost/FamilyApps/main/planner-pc-0.76.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWCthUzZTTEJYdlp1dXhEYjNKTHc0TmxpT01iTzFBTEtDSVdpVzQ2My9VdzdYb2FBV1V6eFJVNitXR0g2RnkwanJYckljTU9uZlVUeTJidzB2b1ozYlF1K0xhK2NXZ2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU0Nzk2CWZpbGU6UGxhbm5lcl8wLjc2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYuMApTYzZ6VHNldUhNM1VPSGlkRW1hNDdPMHVheXc0c3VjbXJhaGJBZHlrWEcwUEkwSWdLZGQzZnh0aGpXQnJMRmpZTjh5YXBYNXI1VGl2eU15NkhVd0NBQT09Cg=="
     }
   }
 }
